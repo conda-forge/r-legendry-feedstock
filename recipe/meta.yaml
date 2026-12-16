@@ -3,7 +3,7 @@
 
 package:
   name: r-legendry
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2af93bda6f52ed7d2ca6e94979727821f0f2f5ed6f74dd214b0a823e6758a6fa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
